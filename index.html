@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML form</title>
+</head>
+
+<body style="background-color:aqua;">
+    <h1>HTML Form with All Form Tags & Input Types</h1>
+    <br>
+    <form method="get">
+        <br>
+        <fieldset>
+            <legend>Basic Inputs</legend>
+            <br>
+            <label for="un">Text:</label>
+            <input type="text" id="un" name="text" required>
+            <br>
+            <br>
+            <label for="pwd">password:</label>
+            <input type="password" id="pwd" name="password" required>
+            <br>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <br>
+            <br>
+            <label for="mobile">Number:</label>
+            <input type="number" id="mobile" title="Enter 10 digits"  name="mobile">
+            <br>
+            <br>
+            <label for="tel">Telephone:</label>
+            <input type="tel" min="1" max="150" id="te1" name="tel">
+            <br>
+            <br>
+            <label for="url">URL:</label>
+            <input type="url" id="url" name="url">
+            <br>
+            <br>
+            <label for="">Search:
+                <input type="search">
+            </label>
+            <br>
+            <br>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Date and Time</legend>
+            <br>
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date">
+            <br>
+            <br>
+            <label for="time">Time :</label>
+            <input type="time" id="time" name="time">
+            <br>
+            <br>
+            <label for="time">DateTime Local:</label>
+            <input type="datetime-local" id="time" name="time">
+            <br>
+            <br>
+            <label for="">month:
+                <input type="month">
+            </label>
+            <br>
+            <br>
+            <label for="">week:
+                <input type="week">
+            </label>
+        </fieldset>
+        <br>
+
+
+        <fieldset>
+            <legend>Selection Controls</legend>
+            <label for="">Gender:
+                <input type="radio" name="Gender">Male
+                <input type="radio" name="Gender">Female
+                <input type="radio" name="Gender">Other
+
+            </label>
+            <br>
+            <br>
+            <label for="">Skills:
+                <input type="checkbox" name="op1">HTML
+                <input type="checkbox" name="op2">css
+                <input type="checkbox" name="op3">JavaScript
+            </label>   
+            <br>
+            <br>
+            <label>Range :
+                <input type="range" min="1" max="10" value="5"></label>
+            <br>
+            <br>
+            <label for="">Color:
+                <input type="color">
+            </label>
+            <br>
+            <br>
+            </fieldset>
+            <br>
+        
+
+            <fieldset>
+                <legend>File Upload</legend>
+
+            <label for="">Upload File:
+                <input type="file"></label>
+            <br>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Comments</legend>
+                <br>
+                <label for="address"> Address:</label><br>
+                <textarea name="address" id="address" rows="7" cols="40"></textarea>
+        <br>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Select Options</legend>
+            <br>
+            <label for="Country">Country:
+                <select name="Country" id="Country">
+                    <option value="india">India</option>
+                    <option value="usa">USA</option>
+                    <option value="uk">UK</option>
+                    <option value="canada">Canada</option>
+                </select>
+            </label>
+            <br>
+            <br>
+            <label for="technologies">Multiple Select:
+                <select id="technologies" name="technologies" multiple>
+                    <!-- /if we use multiple we can two aor more options -->
+                    <option value="python">Python</option>
+                    <option value="java">Java</option>
+                    <option value="C++">C++</option>
+                    <option value="js">javascript</option>
+                </select>
+            </label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Datalist Example</legend>
+            <label for="browser">Choose Browser:
+                <select name="browser" id="browser">
+                    <option value="chrome">chrome</option>
+                    <option value="firefox">Firefox</option>
+                    <option value="edge">Edge</option>
+                    <option value="safari">safari</option>
+                </select>
+            </label>
+            <br>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Progress & Meter</legend>
+            <label for="">Progress:
+                <progress value="50" max="100"></progress>
+            </label>
+            <br>
+            <br>
+            <label for="">Meter:
+                <meter value="50" max="100"></meter>
+            </label>
+            
+            </label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Output Example</legend>
+            <input type="text" placeholder="10">
+            +
+            <input type="text" placeholder="20">=30
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Buttons</legend>
+             <button>Submit</button>
+             <button>Reset</button>
+             <button>Click Me</button>
+             <button>Normal Button</button>
+             <button>Submit Button</button>
+    
+        </fieldset>
+    </form>
+</body>
+
+</html>
